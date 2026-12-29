@@ -1,0 +1,159 @@
+@import "tailwindcss";
+
+@theme {
+  --color-success: #166534;
+  --color-on-success: #FFFFFF;
+  --color-veto: #BE123C;
+  --color-on-veto: #FFFFFF;
+  --color-light-primary: #0038A8;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #002B82;
+  --color-light-on-primary-container: #FFFFFF;
+  --color-light-secondary: #BE123C;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #FFE4E6;
+  --color-light-on-secondary-container: #881337;
+  --color-light-tertiary: #141517;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #2D3136;
+  --color-light-on-tertiary-container: #FFFFFF;
+  --color-light-background: #F4F3EF;
+  --color-light-on-background: #141517;
+  --color-light-surface: #F4F3EF;
+  --color-light-surface-dim: #D6D3CB;
+  --color-light-surface-bright: #FFFFFF;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #EAE8E2;
+  --color-light-surface-container: #E2DFD7;
+  --color-light-surface-container-high: #D6D3CB;
+  --color-light-surface-container-highest: #C9C5BC;
+  --color-light-on-surface: #141517;
+  --color-light-surface-variant: #E6ECF8;
+  --color-light-on-surface-variant: #4B4E54;
+  --color-light-outline: #5A5D64;
+  --color-light-outline-variant: #141517;
+
+  --font-display: "Mulish", sans-serif;
+  --font-headline: "Mulish", sans-serif;
+  --font-title: "Mulish", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-label: "Mulish", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #F4F3EF;
+    color: #141517;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  button,
+  a,
+  input,
+  select {
+    outline-color: #0038A8;
+  }
+
+  :focus-visible {
+    outline: 2px solid #0038A8;
+    outline-offset: -2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      transition-duration: 0.01ms !important;
+      animation-duration: 0.01ms !important;
+    }
+  }
+}
+
+.font-display-hero {
+  font-family: "Mulish", sans-serif;
+  font-size: clamp(2rem, 3.7vw, 3.25rem);
+  line-height: 1.07;
+  letter-spacing: -0.03em;
+  font-weight: 900;
+  text-wrap: balance;
+}
+
+.font-display-md {
+  font-family: "Mulish", sans-serif;
+  font-size: clamp(1.625rem, 2.5vw, 2.25rem);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  font-weight: 800;
+  text-wrap: balance;
+}
+
+.font-headline-md {
+  font-family: "Mulish", sans-serif;
+  font-size: 1.375rem;
+  line-height: 1.27;
+  letter-spacing: -0.015em;
+  font-weight: 700;
+}
+
+.font-title-lg {
+  font-family: "Mulish", sans-serif;
+  font-size: 1.125rem;
+  line-height: 1.33;
+  font-weight: 700;
+}
+
+.font-title-md {
+  font-family: "Mulish", sans-serif;
+  font-size: 0.9375rem;
+  line-height: 1.33;
+  font-weight: 700;
+}
+
+.font-body-lg {
+  font-family: "Inter", sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.55;
+  font-weight: 400;
+}
+
+.font-body-md {
+  font-family: "Inter", sans-serif;
+  font-size: 0.9375rem;
+  line-height: 1.48;
+  font-weight: 400;
+}
+
+.font-body-sm {
+  font-family: "Inter", sans-serif;
+  font-size: 0.8125rem;
+  line-height: 1.45;
+  font-weight: 400;
+}
+
+.font-mono-sm {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.75rem;
+  line-height: 1.35;
+  font-weight: 500;
+}
+
+.font-mono-md {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.875rem;
+  line-height: 1.4;
+  font-weight: 600;
+}
